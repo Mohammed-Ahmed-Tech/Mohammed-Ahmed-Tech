@@ -1,16 +1,83 @@
-## Hi there 👋
+# Hi, I'm Mohammed Abdulhakim Abbas Ahmed 👋
 
-<!--
-**Mohammed-Ahmed-Tech/Mohammed-Ahmed-Tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Information Technology Graduate | Teaching Assistant | Full-Stack Developer**
 
-Here are some ideas to get you started:
+📍 Taiz, Yemen · 🏛️ Al-Saeed University
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🎓 About Me
+
+I am an Information Technology graduate and a Teaching Assistant at Al-Saeed University, Yemen. I graduated in June 2026, ranking first in my cohort with a cumulative average of **95.48%**.
+
+My background combines software development, database design, and university teaching. Through my teaching experience, I have become increasingly interested in how computing and artificial intelligence can help address challenges in education.
+
+I am currently developing my skills in Python, machine learning, and academic research as I prepare for graduate studies in Computer Science.
+
+## 🔬 Research Interests
+
+- Artificial Intelligence and Machine Learning
+- Educational Data Mining
+- Intelligent Academic Support Systems
+- Natural Language Processing
+- Database and Information Systems
+- Information Security
+
+## 💻 Technical Skills
+
+| Area | Technologies & Concepts |
+|------|-------------------------|
+| Programming | PHP, Python |
+| Web Development | HTML, CSS, JavaScript |
+| Databases | MySQL, SQL, Relational Database Design |
+| Software Engineering | System Analysis, Requirements Engineering |
+| Information Security | Authentication, Access Control |
+| Development Tools | Git, GitHub |
+
+## 🚀 Graduation Project
+
+### Web-Based Academic and Financial Management System
+
+An integrated web application designed to manage academic and financial processes within educational institutions.
+
+**My role:** System Analyst and Full-Stack Developer
+
+**Project grade:** 96/100
+
+Key features include:
+
+- Student admissions and registration
+- Academic records and grade management
+- Financial tracking
+- Role-based access control
+- Relational database management
+
+**Technologies:** PHP, MySQL, HTML, CSS, JavaScript
+
+## 👨‍🏫 Teaching Experience
+
+**Teaching Assistant — Al-Saeed University**  
+September 2026 – Present
+
+- Delivering theoretical and practical computing classes.
+- Preparing laboratory exercises and educational materials.
+- Supporting undergraduate students in developing practical computing skills.
+
+## 🏆 Academic Achievements
+
+- Ranked first in my graduating cohort.
+- Graduated with a cumulative average of 95.48%.
+- Received Academic Excellence Awards in 2024 and 2026.
+
+## 🌱 Currently Learning
+
+- Python for Data Science
+- Machine Learning Fundamentals
+- Research Methodology and Academic Writing
+- Git and GitHub
+
+## 🎯 Future Goals
+
+I aim to pursue a master's degree in Computer Science and explore how machine learning can help identify students who need academic support at an early stage.
+
+My long-term goal is to contribute to the development of accessible and practical educational technologies, particularly in communities with limited resources.
