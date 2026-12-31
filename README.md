@@ -69,6 +69,26 @@ September 2026 – Present
 - Graduated with a cumulative average of 95.48%.
 - Received Academic Excellence Awards in 2024 and 2026.
 
+## 🏅 Certifications & Digital Badges
+
+### Agents and Workflows — OpenAI Academy
+
+<a href="https://oaiacademy.credential.net/24881e96-6157-40a8-a496-25ee54bd8c46">
+  <img src="./openai-agents-workflows.png" width="150" alt="OpenAI Academy - Agents and Workflows Badge">
+</a>
+
+**Issued:** December 2026  
+**Expires:** June 2027
+
+Completed a practical course on designing and improving
+AI-assisted workflows, defining agent tasks, gathering
+relevant context, and verifying AI-generated outputs
+through human review.
+
+**Skills:** AI Agents · Prompt Engineering · Workflow Automation · Generative AI
+
+[Verify Credential ↗](https://oaiacademy.credential.net/24881e96-6157-40a8-a496-25ee54bd8c46)
+
 ## 🌱 Currently Learning
 
 - Python for Data Science
